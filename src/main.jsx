@@ -7,6 +7,7 @@ import Data from './pages/Data.jsx';
 import Home from './pages/Home.jsx';
 import Product from './pages/Product.jsx';
 import Seller from './pages/Seller.jsx';
+import AppLayout from './layouts/AppLayout.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -14,7 +15,7 @@ createRoot(document.getElementById('root')).render(
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/about' element={<About />} />
-        <Route path='/data'>
+        <Route path='/data' element={<AppLayout />}>
           <Route index element={<Data />} />
           <Route path='products' element={<Product />} />
           <Route path='customers' element={<Customer />} />
