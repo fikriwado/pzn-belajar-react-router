@@ -1,6 +1,8 @@
-import { NavLink, Outlet } from 'react-router';
+import { NavLink, Outlet, useLocation } from 'react-router';
 
 const AppLayout = () => {
+  const location = useLocation();
+
   return (
     <>
       <div style={{ backgroundColor: 'red', padding: '4px 8px' }}>
@@ -26,7 +28,12 @@ const AppLayout = () => {
         <Outlet />
       </div>
       <div style={{ backgroundColor: 'yellow', padding: '4px 8px' }}>
-        <p>This is Footer</p>
+        <p style={{ margin: 0 }}>This is Footer</p>
+        <small style={{ fontStyle: 'italic' }}>
+          Location: {location.pathname}
+          {location.search}
+          {location.hash}
+        </small>
       </div>
     </>
   );
