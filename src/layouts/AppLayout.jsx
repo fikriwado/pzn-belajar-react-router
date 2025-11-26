@@ -1,4 +1,4 @@
-import { Link, Outlet } from 'react-router';
+import { NavLink, Outlet } from 'react-router';
 
 const AppLayout = () => {
   return (
@@ -9,16 +9,16 @@ const AppLayout = () => {
       <div>
         <ul>
           <li>
-            <Link to='/data/products'>Products</Link>
+            <NavLink to='/data/products'>Products</NavLink>
           </li>
           <li>
-            <Link to='/data/sellers'>Sellers</Link>
+            <NavLink to='/data/sellers'>Sellers</NavLink>
           </li>
           <li>
-            <Link to='/data/customers'>Customers</Link>
+            <NavLink to='/data/customers'>Customers</NavLink>
           </li>
           <li>
-            <Link to={{ pathname: '/data/products', search: '?category=shoes', hash: '#top' }}>Customers</Link>
+            <NavLink to={{ pathname: '/data/products', search: '?category=shoes', hash: '#top' }}>Products</NavLink>
           </li>
         </ul>
       </div>

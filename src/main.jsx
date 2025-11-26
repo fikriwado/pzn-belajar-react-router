@@ -1,3 +1,4 @@
+import './main.css';
 import { BrowserRouter, Route, Routes } from 'react-router';
 import { createRoot } from 'react-dom/client';
 import { StrictMode } from 'react';
