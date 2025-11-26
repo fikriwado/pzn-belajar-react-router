@@ -12,6 +12,7 @@ import Seller from './pages/Seller.jsx';
 import AppLayout from './layouts/AppLayout.jsx';
 import Image from './pages/Image.jsx';
 import NotFound from './pages/NotFound.jsx';
+import ProductSearch from './pages/ProductSearch.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -23,6 +24,7 @@ createRoot(document.getElementById('root')).render(
         <Route path='/data' element={<AppLayout />}>
           <Route index element={<Data />} />
           <Route path='products' element={<Product />} />
+          <Route path='products/search' element={<ProductSearch />} />
           <Route path='products/:id' element={<ProductDetail />} />
           <Route path='customers' element={<Customer />} />
           <Route path='sellers' element={<Seller />} />
